@@ -1,0 +1,25 @@
+Bug ID: 1892345
+Product: Firefox
+Component: Tab Management
+Summary: Browser crashes when opening more than 50 tabs
+Status: RESOLVED FIXED
+Reported: 2025-05-01
+Reporter: John Tester
+
+Steps to Reproduce:
+1. Open Firefox browser.
+2. Open 50 or more tabs quickly.
+3. The browser crashes after reaching ~50 tabs.
+
+Expected Result:
+The browser should remain stable even with many tabs open.
+
+Actual Result:
+Firefox crashes unexpectedly.
+
+Resolution:
+Fixed in build 126.0a1 (Nightly).
+
+Additional Notes:
+- Crash confirmed on Windows 10 and Ubuntu 22.04.
+- Related bug: 1787654 (Memory usage with multiple tabs).
